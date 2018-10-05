@@ -15,7 +15,8 @@ Pull request
 
 Put a settings button on the toolbar, Add a floating button to Main Activity that Creates an Event
 (send toast on click)
-(1) (THIS NEXT WEEK)
+(1) 
+(THIS NEXT WEEK)
 
 
 Create Event Activity ***
