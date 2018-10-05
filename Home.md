@@ -1,58 +1,59 @@
 # Sprint planning (Deliverables 2)
 
-Todo:
-finish basic deliverable this weekend
-Theron, Me
+## Finish basic deliverable
+###Theron, Andrew
+####Due: This Weekend
+incorporating CardView, EventInfo/rename, moving cards between tabs
+add/remove card
 
-(incorporating CardView, EventInfo/rename, moving cards between tabs)
-(add/remove card)
-(Theron and Me) (2) THIS WEEKEND
+##Basic Deliverable Pull Request
+### who: 1 (+1?)
+####due: this weekend
 
-
-Pull request
-(Royce? One other?) THIS WEEKEND
-
-
+## UI feature additions
+###who: 1
+####Due: Wednesday? (giving time for pull request review)
 Put a settings button on the toolbar, Add a floating button to Main Activity that Creates an Event
 (send toast on click)
-(1) 
-(THIS NEXT WEEK)
 
+##Create Event Activity
+### who: 1
+####Wednesday? (giving time for pull request review)
+Keep in sync with Expanded Event view person about EventInfo formatting
+XML
+Event Info Specs
+create_to_main intent
+onFinish()
 
-Create Event Activity ***
-	XML
-	Event Info Specs
-	create_to_main intent
-	onFinish()
-(1 and Expanded Event View) THIS NEXT WEEK
+##Expanded Event View
+### who: 1
+####Due: Wednesday? (giving time for pull request review)
+Keep in sync with the Create Event Activity person about EventInfo formatting
+Dialogue Fragment
+Event Info
+Interest Button
+handle click()
+get/load event info
 
-
-Expanded Event View ***
-	Dialogue Fragment
-	Event Info
-	Interest Button
-	handle click()
-	get/load event info
-(1 and Create Event Activity) THIS NEXT WEEK
-
-
-Pull Requests (finished by Friday Noon, ideally)
-2? 1?
-
-
-
-Create a simple settings activity
-	UI Color theme -- light or dark (checklist preference)
-	Shared Preference Fragment? (maybe later)
-(1) maybe next week? not necessary for deliverable.
-
-
-Fancifying event cards?
-	(preview)
-(1) maybe next week? not sure.
+##Pull Requests
+### who: 1 (+1?)
+### Due: Deliverable 2 time
 
 
 
-Later:  event deletion
-	database
-	logging in
+##Create a simple settings activity
+### who: 1
+####Due: unsure, not necessary for deliverable
+UI Color theme -- light or dark (checklist preference)
+Shared Preference Fragment? (maybe later)
+
+
+
+##Fancifying event cards
+### who: 1
+####Due: unsure, not necessary for deliverable
+
+##Later:
+event deletion
+database
+logging in
