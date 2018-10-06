@@ -1,4 +1,4 @@
-# Sprint planning (Deliverables 2)
+# App Feature Planning
 
 ## Finish basic deliverable
 ### Theron, Andrew
