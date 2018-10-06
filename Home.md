@@ -44,6 +44,6 @@ Shared Preference Fragment? (maybe later)
 ### who: 1
 
 ## Later:
-event deletion
-database
+event deletion,
+database,
 logging in
