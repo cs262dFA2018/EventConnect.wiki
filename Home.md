@@ -26,14 +26,10 @@ Interest Button;
 handle click();
 get/load event info;
 
-## Pull Requests
-### who: 1 (+1?)
-
 ## Create a simple settings activity
 ### who: 1
 UI Color theme -- light or dark (checklist preference);
 Shared Preference Fragment? (maybe later)
-
 
 
 ## Fancifying event cards
