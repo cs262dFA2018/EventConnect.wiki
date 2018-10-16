@@ -1,12 +1,8 @@
 # App Feature Planning
 
-## Finish basic deliverable
-### Theron, Andrew
-incorporating CardView, EventInfo/rename, moving cards between tabs,
-add/remove card
-
-## Basic Deliverable Pull Request
-### who: 1 (+1?)
+## Remove card
+### Who: 1
+Remove card
 
 ## UI feature additions
 ### who: 1
